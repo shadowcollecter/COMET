@@ -1,0 +1,16 @@
+file	sha256	requests	measured_utc	device
+alibaba-all-cxl-io.csv.gz	97e2b8da26e26544ed1ab082f4dc1d298d94cdaf8a7db222c804cd07b33c91f4	1561	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+alibaba-comet.csv.gz	31962493a859fa51980e6e56f39e2e37c982566a6816b49770b3c09fd2bf318b	1561	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+alibaba-no-path-switching.csv.gz	f1a78b8d6b34e21558b257a360c03e8805c2591b48d717a3f10d2569b419489a	1561	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+amazon_m2-all-cxl-io.csv.gz	8596533a882b0b502d93dcf9634ad66caad9e6452cd9ad1f859344409df56f04	5635	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+amazon_m2-comet.csv.gz	cc0820abf2d2b161d5dc17673576c525be7747203406676190bdd62a0fa89fde	5635	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+amazon_m2-no-path-switching.csv.gz	c1352962daac442f36d8e97a4b986c339bac72157d52f85afd3d0e337b48c66b	5635	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+avazu-all-cxl-io.csv.gz	ef788160602106a7e4583fc1486cc8bccb8615c01bbd93841a2198aa3b3320b9	63171	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+avazu-comet.csv.gz	72138c23b56146716d6e93ee32771a109d78071173ede7454fa9f7d1d3afb942	63171	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+avazu-no-path-switching.csv.gz	7d5d303998212e80f308492e446aec3d5963801824f2cc79bbc8e1b1aff95cae	63171	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteo-all-cxl-io.csv.gz	d03e3c60bc68bbc2b155e7e5d9aea314224e0ea0d05dd379b5dbcb52f5cf1904	71626	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteo-comet.csv.gz	e1932df56ac3329118d1cefb6681d00954e24ae9142f2ce2d398e88f5da5f069	71626	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteo-no-path-switching.csv.gz	4a8a0ffa7a0f34e451ab1f40629d8b85086f49b12e7fc9e4476c55c38230939c	71626	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteotb-all-cxl-io.csv.gz	12fda5942e9c5ad2303056192ef47bf8af7940e2ea2383c4ec593e4595d5ac45	31843	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteotb-comet.csv.gz	fa2b8cfb9f42a7f46883b49ec0451b4584b406dadc0171547b25e4578755bfd5	31843	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteotb-no-path-switching.csv.gz	aac148b17d8f88ce7eca35e878fe9b5e6a07ec431a832010bdae53d2b9d72b52	31843	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0

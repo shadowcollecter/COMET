@@ -1,0 +1,11 @@
+file	sha256	requests	measured_utc	device
+alibaba-comet.csv.gz	31962493a859fa51980e6e56f39e2e37c982566a6816b49770b3c09fd2bf318b	1561	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+alibaba-maxembed.csv.gz	4bdd2e8b2de3020f5c2069073c21e0ce7d89f75f9af6125639409b788fd67fbf	1561	2026-12-30	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+amazon_m2-comet.csv.gz	cc0820abf2d2b161d5dc17673576c525be7747203406676190bdd62a0fa89fde	5635	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+amazon_m2-maxembed.csv.gz	4f3c0297dd5978ca3d3116f1ed47487812c579bbc5b3a01bbc2148aac9c8c463	5635	2026-12-30	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+avazu-comet.csv.gz	72138c23b56146716d6e93ee32771a109d78071173ede7454fa9f7d1d3afb942	63171	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+avazu-maxembed.csv.gz	ebdb86fa65dfd107377d247e3acc166f00dbe42d68c97be2599c57f57cccbf04	63171	2026-12-30	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteo-comet.csv.gz	e1932df56ac3329118d1cefb6681d00954e24ae9142f2ce2d398e88f5da5f069	71626	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteo-maxembed.csv.gz	0e5cdbd9948c6cfddc93163ae3d1a17a4092dc6505e93e125b6d54e463c0dfdd	71626	2026-12-30	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteotb-comet.csv.gz	fa2b8cfb9f42a7f46883b49ec0451b4584b406dadc0171547b25e4578755bfd5	31843	2026-12-29	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
+criteotb-maxembed.csv.gz	ca8f06c7c23901c17072238e5b449ea26446fe8d261c176215fa7db43205278f	31843	2026-12-30	Cylon emulated CXL-SSD: page read 85 us, channel transfer 3.5 us, 8 channels x 8 LUNs, device prefetch 0
