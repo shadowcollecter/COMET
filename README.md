@@ -9,8 +9,7 @@ without a mapping table. This documentation explains how to build and use the sy
 
 You can use the `run_all.sh` script in the `ae_scripts` folder to execute the evaluation
 procedure. It runs the online procedure of COMET and draws two figures of the paper: Figure 4 with
-COMET and MaxEmbed, and Figure 6 with COMET and its two variants (all misses through CXL.io, no
-path switching).
+COMET, and Figure 6 with COMET and its two variants (all misses through CXL.io, no path switching).
 
 `run_all.sh` accepts three parameters: the first one specifies the log folder, which holds the
 per-request records, the second one specifies which experiment to run, and the third one names
@@ -22,7 +21,7 @@ the workload to measure.
 Figures and the plotted values are saved in `<log_dir>/figures`.
 
 The second parameter can be one of the following:
-- 1 - Run exp1.sh and draw Figure 4 (end-to-end latency and throughput): COMET and MaxEmbed
+- 1 - Run exp1.sh and draw Figure 4 (end-to-end latency and throughput): COMET
 - 2 - Run exp2.sh and draw Figure 6 (contribution of components): COMET, COMET with all misses through CXL.io, COMET without path switching
 
 If you do not specify the second parameter, the script handles both experiments.
